@@ -1,0 +1,22 @@
+.myButtons{
+    font-size: 4rem;
+    border: none;
+    border-radius: 12px;
+    margin: 10px 15px;
+}
+
+.enabled{
+    background-color: #008000a9;
+    color:rgb(197, 18, 18);
+}
+
+.hover{
+    font-weight: bold;
+    box-shadow: 0 0 15px hsla(0, 0%, 0%, 0.362);
+}
+
+.disabled{
+    background-color: gray;
+    color: darkred;
+    cursor: not-allowed;
+}

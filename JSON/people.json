@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Fidel",
+        "age": 18,
+        "isEmployed": true,
+        "Hobbies": ["coding", "watching movies", "nature walks"]
+    },
+    {
+        "name": "Fabian",
+        "age": 16,
+        "isEmployed": true,
+        "Hobbies": ["reading", "house chores", "playing video games"]
+    },
+    {
+        "name": "Gordon",
+        "age": 11,
+        "isEmployed": false,
+        "Hobbies": ["football", "riding bikes"]
+    }
+]

@@ -1,0 +1,15 @@
+body{
+    margin: 0;
+}
+#myBox{
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    border:none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7.5rem;
+    position:relative;
+    border-radius: 40px;
+}

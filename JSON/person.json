@@ -1,0 +1,6 @@
+{
+    "name": "Fidel",
+    "age": 18,
+    "isEmployed": true,
+    "Hobbies": ["coding", "watching movies", "nature walks"]
+}

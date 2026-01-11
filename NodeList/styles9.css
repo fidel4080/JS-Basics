@@ -1,0 +1,10 @@
+.myButtons{
+    font-size: 4rem;
+    color: white;
+    margin: 10px;
+    padding: 10px 15px;
+    background-color: hsla(240, 100%, 50%, 0.663);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
